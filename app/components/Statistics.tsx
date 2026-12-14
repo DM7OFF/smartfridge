@@ -1,17 +1,11 @@
 "use client"
 
 import { useEffect, useState } from "react"
-import { useSupabase } from "@/app/supabase/client"
+import { useSupabase } from "../../supabase/client"
+import Statistics from "@/components/Statistics"
+import ExpirationChart from "@/components/ExpirationChart"
 
-interface StatCardProps {
-  title: string
-  value: string | number
-  subtitle: string
-  bgColor: string
-  icon: React.ReactNode
-}
-
-export function Statistics() {
+export default function Statistics() {
   const { supabaseServerClient } = useSupabase()
   const [stats, setStats] = useState({
     totalItems: 0,

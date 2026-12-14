@@ -32,12 +32,12 @@
         "lib/*"
       ]
     },
+    "incremental": true,
     "plugins": [
       {
         "name": "next"
       }
-    ],
-    "incremental": true
+    ]
   },
   "include": [
     "next-env.d.ts",
