@@ -25,7 +25,6 @@ export function Statistics() {
       const { data: { user} } = await supabaseServerClient.auth.getUser()
       if (!user) return
 
-      // Fetch all inventory items for the user
       const { data, error } = await supabaseServerClient
         .from("inventory_items")
         .select("*")
