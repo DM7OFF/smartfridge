@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom properties for the soft green palette */
+:root {
+  --color-soft-green: #a8d5ba;
+  --color-soft-green-light: #d4e8e2;
+  --color-soft-green-dark: #6cad9a;
+}
+
+/* Card styles using base Tailwind classes */
+.bg-white {
+  --bg-white: white;
+}
+.rounded-xl {
+  border-radius: 1rem;
+}
+.shadow-sm {
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+.border {
+  border-width: 1px;
+}
+.border-gray-100 {
+  border-color: #f3f4f6;
+}
+
+/* Text colors */
+.text-gray-900 { color: #111827; }
+.text-gray-600 { color: #4b5563; }
+.text-gray-500 { color: #6b7280; }
+.text-gray-400 { color: #9ca3af; }
+.text-green-500 { color: #22c55e; }
+.text-yellow-500 { color: #f59e0b; }
+.text-orange-500 { color: #f97316; }
+.text-red-500 { color: #ef4444; }
+.text-green-100 { color: #d1e7dd; }
+.text-yellow-100 { color: #fff3cd; }
+.text-orange-100 { color: #f8d7da; }
+.text-red-100 { color: #f5c6cb; }
+
+/* Button base styles */
+button {
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  padding: 0.5rem 1rem;
+}
+
+/* Primary button - use soft green */
+.btn-primary {
+  @apply bg-soft-green text-white;
+}
+
+/* Secondary button */
+.btn-secondary {
+  @apply bg-gray-100 text-gray-800 hover:bg-gray-200;
+}
+
+/* Status badge styles */
+.badge-fresh {
+  @apply bg-green-100 text-green-800 px-2 py-1 rounded text-xs mr-1;
+}
+.badge-expiring {
+  @apply bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs mr-1;
+}
+.badge-urgent {
+  @apply bg-orange-100 text-orange-800 px-2 py-1 rounded text-xs mr-1;
+}
+.badge-expired {
+  @apply bg-red-100 text-red-800 px-2 py-1 rounded text-xs mr-1;
+}
+
+/* Notification toast */
+.toast-custom {
+  --toast-background: white;
+  --toast-border: #a8d5ba;
+}
+
+/* Scanner overlay */
+.scanner-overlay {
+  @apply fixed inset-0 flex items-center justify-center bg-black/50;
+}
